@@ -67,6 +67,8 @@ Abre `http://localhost:3000` para la tienda y `http://localhost:3000/login` para
 
 ## Evidencia para el examen
 
+La [guía de verificación del frontend](docs/verificacion.md) reúne los recorridos que se deben evidenciar y sus referencias al código.
+
 | Requisito | Evidencia disponible o pendiente |
 | --- | --- |
 | Aplicación web y tres o más módulos | Rutas de tienda y panel, tabla de módulos e instrucciones de ejecución de este README |
